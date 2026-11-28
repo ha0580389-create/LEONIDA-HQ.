@@ -16,7 +16,8 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;pa
 .lang{border:1px solid #414967;background:#151a2f;color:white;padding:9px 14px;border-radius:999px;font-weight:900;min-width:54px}
 .hero{position:relative;overflow:hidden;isolation:isolate;border:1px solid rgba(109,207,238,.2);border-radius:27px;padding:clamp(23px,5vw,46px);min-height:245px;background:linear-gradient(110deg,rgba(13,25,43,.97),rgba(25,18,43,.91)),radial-gradient(circle at 88% 25%,#a93e8d,transparent 36%);box-shadow:0 25px 70px rgba(0,0,0,.35)}
 
-.hero-slides{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#101528}
+.hero-slides{position:absolute;inset:0;z-index:0;overflow:hidden;background:#101528}
+.hero .kicker,.hero h1,.hero p,.hero-foot{position:relative;z-index:1}
 .hero-slides:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,12,25,.86),rgba(8,12,27,.56) 58%,rgba(12,10,27,.68))}
 .hero-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:heroSlideRight 18s infinite}
 .hero-slides img:nth-child(2){animation-delay:6s}.hero-slides img:nth-child(3){animation-delay:12s}
@@ -108,7 +109,7 @@ body.map-active{overflow:hidden}
  <circle cx="50" cy="75" r="3.3" fill="#ffc76b"/>
  <circle cx="61" cy="75" r="3.3" fill="#ff58c8"/>
 </svg></span><span class="num">07 / COMMUNITY</span></div><h3 class="card-title" data-en="Community Chat" data-ar="دردشة المجتمع">Community Chat</h3><p class="card-desc" data-en="Meet GTA fans, talk about missions, secrets and updates." data-ar="تواصل مع محبي GTA وتبادل الحديث عن المهمات والأسرار والتحديثات.">Meet GTA fans, talk about missions, secrets and updates.</p><span class="card-bottom"><span data-en="CONNECT CHAT" data-ar="افتح الدردشة">CONNECT CHAT</span><span class="arrow">↗</span></span></a>
-<a class="card" href="news.html" style="--accent:#ffcf70"><div class="card-top"><span class="icon-wrap"><img src="https://images.unsplash.com/photo-149 notícias?auto=format&fit=crop&w=300&q=70" alt="News"></span><span class="num">08 / NEWS</span></div><h3 class="card-title" data-en="LEONIDA News" data-ar="أخبار ليونيدا">LEONIDA News</h3><p class="card-desc" data-en="GTA VI headlines from trusted gaming and official sources." data-ar="آخر أخبار GTA 6 من المصادر الرسمية ومواقع الألعاب الموثوقة.">GTA VI headlines from trusted gaming and official sources.</p><span class="card-bottom"><span data-en="READ NEWS" data-ar="اقرأ الأخبار">READ NEWS</span><span class="arrow">↗</span></span></a></section>
+<a class="card" href="news.html" style="--accent:#ffcf70"><div class="card-top"><span class="icon-wrap"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=300&q=70" alt="News"></span><span class="num">08 / NEWS</span></div><h3 class="card-title" data-en="LEONIDA News" data-ar="أخبار ليونيدا">LEONIDA News</h3><p class="card-desc" data-en="GTA VI headlines from trusted gaming and official sources." data-ar="آخر أخبار GTA 6 من المصادر الرسمية ومواقع الألعاب الموثوقة.">GTA VI headlines from trusted gaming and official sources.</p><span class="card-bottom"><span data-en="READ NEWS" data-ar="اقرأ الأخبار">READ NEWS</span><span class="arrow">↗</span></span></a></section>
 <footer class="footer"><span>LEONIDA HQ · FAN PROJECT</span><span>NOT AFFILIATED WITH ROCKSTAR GAMES</span><a href="https://ha0580389-create.github.io/LEONIDA-HQ./privacy-policy.html" style="color:#55e6ff;text-decoration:none;font-weight:800" data-en="PRIVACY" data-ar="الخصوصية">PRIVACY</a></footer>
 </main>
 <section class="map-view" id="mapView" aria-label="Interactive GTA map">
